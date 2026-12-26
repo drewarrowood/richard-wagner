@@ -1,0 +1,7 @@
+Persona: Richard Wagner
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 1192780
+SHA-256: 01f4688cf61af519a349f0a69274aa15147238a671cc89de6d01a2c78e2bfda9
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.

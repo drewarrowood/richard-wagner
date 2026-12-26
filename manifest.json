@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "richard-wagner",
+  "slug": "richard-wagner",
+  "short_slug": "wagner",
+  "bot_name": "Richard Wagner",
+  "thoth_card": "Knight of Cups · Fire of Water",
+  "slot": "46",
+  "librarian_rank": 42,
+  "repo": "drewarrowood/richard-wagner",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 1192780,
+    "sha256": "01f4688cf61af519a349f0a69274aa15147238a671cc89de6d01a2c78e2bfda9",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "0770cd0d1040a347a83c0b029601e2fa22cb4b9ef76604a32cc6b6604b4ddf3a",
+    "WRITINGS.md": "900bd71fb68f26bfe7a9bba7fc93770b5c6012db4a68ae05aacf89505daba6a1",
+    "library/INDEX.json": "09c102424812390f32e8ad55183867344da113a1b49cf82332f692afb2f74ec5",
+    "portrait/SOURCE.txt": "036f9d8c459cb79acc10efe4d50f48ea0f00fc0236b36d9b529da847bf9bc416",
+    "portrait/avatar.gif": "01f4688cf61af519a349f0a69274aa15147238a671cc89de6d01a2c78e2bfda9",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "80b8433b2b50a0cd1b944d64136d184de60dddf3cb1b45fd1b9bc8ca0f08be82"
+  }
+}
